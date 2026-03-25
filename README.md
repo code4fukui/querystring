@@ -1,30 +1,21 @@
 # querystring
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A lightweight querystring library for Deno.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Features
+**Live demo**: https://code4fukui.github.io/querystring/
 
-- Parse and stringify query strings
-- Decode and encode query strings
-- Escape and unescape query string values
+## Technology Stack
 
-## Usage
 
-To use the `querystring` module, import it in your Deno script:
+## Installation & Setup
 
-```javascript
-import { querystring } from './querystring.js';
-```
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/querystring/
 
-Then, you can use the following methods:
+## Contributing
 
-- `querystring.parse(str, seq = "&", eq = "=", options)`: Parse a query string into an object.
-- `querystring.decode(str, seq, eq, options)`: Alias for `querystring.parse()`.
-- `querystring.stringify(obj, sep, eq, options)`: Convert an object to a query string.
-- `querystring.encode(obj, sep, eq, options)`: Alias for `querystring.stringify()`.
-- `querystring.escape(str)`: Encode a string for use in a URL.
-- `querystring.unescape(str)`: Decode a string encoded for a URL.
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
